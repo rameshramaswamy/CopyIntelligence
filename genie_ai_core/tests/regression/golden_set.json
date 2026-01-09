@@ -1,0 +1,14 @@
+[
+  {
+    "id": "1",
+    "prompt": "Write a LinkedIn hook about AI Agents.",
+    "expected_criteria": ["Under 15 words", "No hashtags", "Must use 'You'"],
+    "banned_words": ["delve", "landscape"]
+  },
+  {
+    "id": "2",
+    "prompt": "Explain Quantum Computing to a 5th grader.",
+    "expected_criteria": ["Simple analogy", "No jargon"],
+    "banned_words": ["superposition", "entanglement"]
+  }
+]
